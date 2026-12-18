@@ -1,0 +1,20 @@
+[general]
+name=Historiske Kort På Nettet
+description=Klient til historiskeKort.dk med geografisk søgning, fritekst, kortgruppe, kortværk, år og målestok, lokalt preview, JPEG-download og visning af valgt kort med omtrentlig georeferering. 
+about=search and view historic maps from historiskekort.dk directly in Qgis.
+version=0.2.2
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+author=Morten Wulff Ingvorsen (baseret på Historiske Kort Finder 2.6.0 af Marco Willms)
+email=wulle489@gmail.com
+category=Web
+icon=icon.png
+repository=https://github.com/wulle489/Historiske_Kort_Paa_Nettet
+tracker=https://github.com/wulle489/Historiske_Kort_Paa_Nettet
+homepage=https://historiskekort.dataforsyningen.dk/kort
+experimental=False
+deprecated=False
+tags=historiske kort,dataforsyningen,arkiv,matrikelkort,topografiske kort,søkort,historie,danmark,denmark,historiske geodata
+license=GNU General Public License v3.0
+hasProcessingProvider=no
+server=False
